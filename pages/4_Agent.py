@@ -424,7 +424,7 @@ def yearChart(drugsList):
 
   
 agent = Agent(
-    "google-gla:gemini-3.5-flash-lite",
+    "google:gemini-3.5-flash-lite",
     instructions=(
         "You are PharmBot, a friendly educational assistant. "
         "You specialize in prescription drug shortages, pharmacy, and pharmaceutical supply chains. "
